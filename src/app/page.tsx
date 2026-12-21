@@ -13,12 +13,14 @@ const features = [
 export default function Home() {
   return (
     <main>
+      {/*
       <div className="bg-[#173f31] text-white text-sm">
         <div className="section py-2 flex items-center justify-between gap-4">
           <p><span className="font-semibold">Founding offer</span> <span className="text-white/80">First 100 landlords: £12.99 <span className="font-bold text-[#bfe8d7]">£4.99/month for life</span>, any number of properties</span></p>
           <a href="#lp-offer" className="text-[#bfe8d7] font-medium hover:underline whitespace-nowrap">See offer →</a>
         </div>
       </div>
+      */}
 
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur border-b" style={{borderColor:"var(--line)"}}>
         <div className="section h-16 flex items-center justify-between gap-4">
@@ -29,7 +31,7 @@ export default function Home() {
           <nav className="hidden md:flex items-center gap-6 text-sm text-[#3f5a4f]">
             <a href="#lp-how" className="hover:text-[#173f31]">How it works</a>
             <a href="#lp-demo" className="hover:text-[#173f31]">Demo</a>
-            <a href="#lp-offer" className="hover:text-[#173f31]">Pricing</a>
+            {/* <a href="#lp-offer" className="hover:text-[#173f31]">Pricing</a> */}
             <a href="#lp-faq" className="hover:text-[#173f31]">FAQ</a>
             <a href="#lp-contact" className="hover:text-[#173f31]">Contact</a>
           </nav>
@@ -75,9 +77,9 @@ export default function Home() {
             <p className="text-[#4f655b] mb-5">So I built the tool I wanted: one place that shows what every property really makes and warns you before anything runs out. I use it myself, and every feature request reaches me directly.</p>
             <p className="font-medium text-[#173f31]">— Vlad, founder of TrackMyProperties</p>
           </div>
-          <div className="flex lg:justify-end">
+          {/* <div className="flex lg:justify-end">
             <a href="#lp-offer" className="btn btn-primary">Claim my founding place →</a>
-          </div>
+          </div> */}
         </div>
       </section>
 
@@ -154,6 +156,7 @@ export default function Home() {
         </div>
       </section>
 
+      {/*
       <section id="lp-offer" className="bg-white border-y" style={{borderColor:"var(--line)"}}>
         <div className="section py-16 grid lg:grid-cols-2 gap-10 items-start">
           <div>
@@ -194,6 +197,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      */}
 
       <section className="section py-16">
         <h2 className="text-3xl font-extrabold tracking-tight mb-8">Zero risk to try it</h2>

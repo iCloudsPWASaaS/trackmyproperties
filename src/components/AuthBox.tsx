@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 
 export function AuthBox() {
   const r = useRouter();
-  const [mode, setMode] = useState<"register"|"login">("register");
+  const [mode, setMode] = useState<"register"|"login">("login");
   const [loading, setLoading] = useState(false);
   const [err, setErr] = useState("");
   const [form, setForm] = useState({ firstName:"", lastName:"", email:"", password:"", propertyCount:"", marketing:false });
